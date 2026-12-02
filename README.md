@@ -189,6 +189,10 @@ INGLORIOUS Advanced is built with AI coding tools as part of the development wor
 
 What matters is how the code is verified: the full source is public, changes go through automated tests, firmware changes require verified backups and device checks, and [Keyboard support](#keyboard-support) clearly marks which models have been tested on physical hardware.
 
+## Related projects
+
+**Looking for a Glorious CORE alternative for mice?** Check out [**Inglorious**](https://github.com/jerkin-it/Inglorious): a lightweight 5 MB open-source tool for Glorious mice on Windows with direct hardware read-back, no background services, and a CLI.
+
 ## License
 
 The desktop application, adapter and original project tooling are **GPL-3.0-or-later**. Firmware and imported sources retain their own licenses. See [COPYRIGHT.md](COPYRIGHT.md), [LICENSE](LICENSE) and [third-party notices](THIRD-PARTY-NOTICES.md). Release downloads must be accompanied by the matching source package.
