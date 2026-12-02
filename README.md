@@ -183,6 +183,12 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for the clean build, offline checks and c
 
 Please use the issue templates for bugs, feature requests and reports from additional hardware. Do not attach original firmware, personal profiles or unredacted diagnostic logs. Report vulnerabilities as described in [SECURITY.md](SECURITY.md).
 
+**Development note**
+
+INGLORIOUS Advanced is built with AI coding tools as part of the development workflow. Using AI assistance is part of modern software development and makes a free solo project of this scope possible in the first place.
+
+What matters is how the code is verified: the full source is public, changes go through automated tests, firmware changes require verified backups and device checks, and [Keyboard support](#keyboard-support) clearly marks which models have been tested on physical hardware.
+
 ## License
 
 The desktop application, adapter and original project tooling are **GPL-3.0-or-later**. Firmware and imported sources retain their own licenses. See [COPYRIGHT.md](COPYRIGHT.md), [LICENSE](LICENSE) and [third-party notices](THIRD-PARTY-NOTICES.md). Release downloads must be accompanied by the matching source package.
